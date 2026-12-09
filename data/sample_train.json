@@ -1,0 +1,151 @@
+{
+  "_comment": "SAMPLE DEVELOPMENT CONFIGURATION ONLY - NOT OFFICIAL ORGANISER-PROVIDED DATA",
+  "is_sample_data": true,
+  "train_id": "12601",
+  "train_name": "Sample Express",
+  "departure_datetime": "2026-12-15T10:00:00",
+  "classes": ["SL", "3A", "2A"],
+  "stations": [
+    {"station_id": 1, "station_code": "ST01", "name": "Station A", "sequence_number": 1, "distance_from_origin": 0},
+    {"station_id": 2, "station_code": "ST02", "name": "Station B", "sequence_number": 2, "distance_from_origin": 80},
+    {"station_id": 3, "station_code": "ST03", "name": "Station C", "sequence_number": 3, "distance_from_origin": 160},
+    {"station_id": 4, "station_code": "ST04", "name": "Station D", "sequence_number": 4, "distance_from_origin": 250},
+    {"station_id": 5, "station_code": "ST05", "name": "Station E", "sequence_number": 5, "distance_from_origin": 340},
+    {"station_id": 6, "station_code": "ST06", "name": "Station F", "sequence_number": 6, "distance_from_origin": 420},
+    {"station_id": 7, "station_code": "ST07", "name": "Station G", "sequence_number": 7, "distance_from_origin": 510},
+    {"station_id": 8, "station_code": "ST08", "name": "Station H", "sequence_number": 8, "distance_from_origin": 600},
+    {"station_id": 9, "station_code": "ST09", "name": "Station I", "sequence_number": 9, "distance_from_origin": 690},
+    {"station_id": 10, "station_code": "ST10", "name": "Station J", "sequence_number": 10, "distance_from_origin": 780},
+    {"station_id": 11, "station_code": "ST11", "name": "Station K", "sequence_number": 11, "distance_from_origin": 860},
+    {"station_id": 12, "station_code": "ST12", "name": "Station L", "sequence_number": 12, "distance_from_origin": 950}
+  ],
+  "fare_rates": {
+    "SL": {
+      "rate_per_km": 0.50,
+      "reservation_fee": 20.0,
+      "is_ac": false,
+      "minimum_chargeable_distance": 0,
+      "gst_rate": 0.0,
+      "minimum_cancellation_deduction": 60.0
+    },
+    "3A": {
+      "rate_per_km": 1.50,
+      "reservation_fee": 40.0,
+      "is_ac": true,
+      "minimum_chargeable_distance": 200,
+      "gst_rate": 0.05,
+      "minimum_cancellation_deduction": 120.0
+    },
+    "2A": {
+      "rate_per_km": 2.00,
+      "reservation_fee": 60.0,
+      "is_ac": true,
+      "minimum_chargeable_distance": 200,
+      "gst_rate": 0.05,
+      "minimum_cancellation_deduction": 180.0
+    }
+  },
+  "coaches": [
+    {
+      "coach_id": "S1",
+      "class_type": "SL",
+      "sequence_number": 1,
+      "berths": [
+        {"berth_id": 1, "berth_number": 1, "berth_type": "LOWER"},
+        {"berth_id": 2, "berth_number": 2, "berth_type": "MIDDLE"},
+        {"berth_id": 3, "berth_number": 3, "berth_type": "UPPER"},
+        {"berth_id": 4, "berth_number": 4, "berth_type": "LOWER"},
+        {"berth_id": 5, "berth_number": 5, "berth_type": "MIDDLE"},
+        {"berth_id": 6, "berth_number": 6, "berth_type": "UPPER"},
+        {"berth_id": 7, "berth_number": 7, "berth_type": "SIDE_LOWER"},
+        {"berth_id": 8, "berth_number": 8, "berth_type": "SIDE_UPPER"},
+        {"berth_id": 9, "berth_number": 9, "berth_type": "SIDE_LOWER"},
+        {"berth_id": 10, "berth_number": 10, "berth_type": "SIDE_UPPER"}
+      ]
+    },
+    {
+      "coach_id": "S2",
+      "class_type": "SL",
+      "sequence_number": 2,
+      "berths": [
+        {"berth_id": 11, "berth_number": 1, "berth_type": "LOWER"},
+        {"berth_id": 12, "berth_number": 2, "berth_type": "MIDDLE"},
+        {"berth_id": 13, "berth_number": 3, "berth_type": "UPPER"},
+        {"berth_id": 14, "berth_number": 4, "berth_type": "LOWER"},
+        {"berth_id": 15, "berth_number": 5, "berth_type": "MIDDLE"},
+        {"berth_id": 16, "berth_number": 6, "berth_type": "UPPER"},
+        {"berth_id": 17, "berth_number": 7, "berth_type": "SIDE_LOWER"},
+        {"berth_id": 18, "berth_number": 8, "berth_type": "SIDE_UPPER"},
+        {"berth_id": 19, "berth_number": 9, "berth_type": "SIDE_LOWER"},
+        {"berth_id": 20, "berth_number": 10, "berth_type": "SIDE_UPPER"}
+      ]
+    },
+    {
+      "coach_id": "B1",
+      "class_type": "3A",
+      "sequence_number": 3,
+      "berths": [
+        {"berth_id": 21, "berth_number": 1, "berth_type": "LOWER"},
+        {"berth_id": 22, "berth_number": 2, "berth_type": "MIDDLE"},
+        {"berth_id": 23, "berth_number": 3, "berth_type": "UPPER"},
+        {"berth_id": 24, "berth_number": 4, "berth_type": "LOWER"},
+        {"berth_id": 25, "berth_number": 5, "berth_type": "MIDDLE"},
+        {"berth_id": 26, "berth_number": 6, "berth_type": "UPPER"},
+        {"berth_id": 27, "berth_number": 7, "berth_type": "SIDE_LOWER"},
+        {"berth_id": 28, "berth_number": 8, "berth_type": "SIDE_UPPER"},
+        {"berth_id": 29, "berth_number": 9, "berth_type": "SIDE_LOWER"},
+        {"berth_id": 30, "berth_number": 10, "berth_type": "SIDE_UPPER"}
+      ]
+    },
+    {
+      "coach_id": "B2",
+      "class_type": "3A",
+      "sequence_number": 4,
+      "berths": [
+        {"berth_id": 31, "berth_number": 1, "berth_type": "LOWER"},
+        {"berth_id": 32, "berth_number": 2, "berth_type": "MIDDLE"},
+        {"berth_id": 33, "berth_number": 3, "berth_type": "UPPER"},
+        {"berth_id": 34, "berth_number": 4, "berth_type": "LOWER"},
+        {"berth_id": 35, "berth_number": 5, "berth_type": "MIDDLE"},
+        {"berth_id": 36, "berth_number": 6, "berth_type": "UPPER"},
+        {"berth_id": 37, "berth_number": 7, "berth_type": "SIDE_LOWER"},
+        {"berth_id": 38, "berth_number": 8, "berth_type": "SIDE_UPPER"},
+        {"berth_id": 39, "berth_number": 9, "berth_type": "SIDE_LOWER"},
+        {"berth_id": 40, "berth_number": 10, "berth_type": "SIDE_UPPER"}
+      ]
+    },
+    {
+      "coach_id": "A1",
+      "class_type": "2A",
+      "sequence_number": 5,
+      "berths": [
+        {"berth_id": 41, "berth_number": 1, "berth_type": "LOWER"},
+        {"berth_id": 42, "berth_number": 2, "berth_type": "UPPER"},
+        {"berth_id": 43, "berth_number": 3, "berth_type": "LOWER"},
+        {"berth_id": 44, "berth_number": 4, "berth_type": "UPPER"},
+        {"berth_id": 45, "berth_number": 5, "berth_type": "LOWER"},
+        {"berth_id": 46, "berth_number": 6, "berth_type": "UPPER"},
+        {"berth_id": 47, "berth_number": 7, "berth_type": "SIDE_LOWER"},
+        {"berth_id": 48, "berth_number": 8, "berth_type": "SIDE_UPPER"},
+        {"berth_id": 49, "berth_number": 9, "berth_type": "SIDE_LOWER"},
+        {"berth_id": 50, "berth_number": 10, "berth_type": "SIDE_UPPER"}
+      ]
+    }
+  ],
+  "quotas": {
+    "SL": {"GENERAL": 12, "LADIES": 2, "SENIOR": 2, "TATKAL": 4},
+    "3A": {"GENERAL": 12, "LADIES": 2, "SENIOR": 2, "TATKAL": 4},
+    "2A": {"GENERAL": 6, "LADIES": 1, "SENIOR": 1, "TATKAL": 2}
+  },
+  "policy": {
+    "rac_percentage": 0.10,
+    "wl_percentage": 0.30,
+    "capacity_rounding": "ceil",
+    "fare_rounding": "2_decimal",
+    "tatkal_open_days_before": 1,
+    "tatkal_premium_rate": 0.30,
+    "chart_hours_before": 4,
+    "rac_wl_cancellation_cutoff_minutes": 30,
+    "rac_wl_cancellation_deduction": 60.0
+  }
+}

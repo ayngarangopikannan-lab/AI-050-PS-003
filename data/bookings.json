@@ -1,0 +1,518 @@
+[
+    {
+        "booking_id": "1",
+        "source_station": "gdfa",
+        "destination_station": "fdas",
+        "quota": "GENERAL",
+        "class_type": "SL",
+        "fare_total": 0.0,
+        "refund_total": 0.0,
+        "status": "ACTIVE",
+        "passengers": [
+            {
+                "passenger_id": 1,
+                "name": "vsd",
+                "age": 32,
+                "gender": "male",
+                "berth_preference": "NO_PREFERENCE"
+            }
+        ],
+        "reservations": []
+    },
+    {
+        "booking_id": "B001",
+        "source_station": "Station A",
+        "destination_station": "Station D",
+        "quota": "GENERAL",
+        "class_type": "SL",
+        "fare_total": 0.0,
+        "refund_total": 0.0,
+        "status": "ACTIVE",
+        "passengers": [
+            {
+                "passenger_id": 1,
+                "name": "Arun",
+                "age": 25,
+                "gender": "Male",
+                "berth_preference": "NO_PREFERENCE"
+            }
+        ],
+        "reservations": [
+            {
+                "passenger_id": 1,
+                "status": "CNF",
+                "berth_id": 1,
+                "coach_id": "S1",
+                "waiting_number": null,
+                "rac_number": null,
+                "fare": 0.0,
+                "refund": 0.0
+            }
+        ]
+    },
+    {
+        "booking_id": "B001",
+        "source_station": "Station A",
+        "destination_station": "Station D",
+        "quota": "GENERAL",
+        "class_type": "SL",
+        "fare_total": 0.0,
+        "refund_total": 0.0,
+        "status": "ACTIVE",
+        "passengers": [
+            {
+                "passenger_id": 1,
+                "name": "Arun",
+                "age": 25,
+                "gender": "Male",
+                "berth_preference": "NO_PREFERENCE"
+            }
+        ],
+        "reservations": [
+            {
+                "passenger_id": 1,
+                "status": "CNF",
+                "berth_id": 1,
+                "coach_id": "S1",
+                "waiting_number": null,
+                "rac_number": null,
+                "fare": 0.0,
+                "refund": 0.0
+            }
+        ]
+    },
+    {
+        "booking_id": "B001",
+        "source_station": "Station A",
+        "destination_station": "Station D",
+        "quota": "GENERAL",
+        "class_type": "SL",
+        "fare_total": 0.0,
+        "refund_total": 0.0,
+        "status": "ACTIVE",
+        "passengers": [
+            {
+                "passenger_id": 1,
+                "name": "Arun",
+                "age": 25,
+                "gender": "Male",
+                "berth_preference": "NO_PREFERENCE"
+            }
+        ],
+        "reservations": [
+            {
+                "passenger_id": 1,
+                "status": "CNF",
+                "berth_id": 1,
+                "coach_id": "S1",
+                "waiting_number": null,
+                "rac_number": null,
+                "fare": 0.0,
+                "refund": 0.0
+            }
+        ]
+    },
+    {
+        "booking_id": "B001",
+        "source_station": "Station A",
+        "destination_station": "Station D",
+        "quota": "GENERAL",
+        "class_type": "SL",
+        "fare_total": 0.0,
+        "refund_total": 0.0,
+        "status": "ACTIVE",
+        "passengers": [
+            {
+                "passenger_id": 1,
+                "name": "Arun",
+                "age": 25,
+                "gender": "Male",
+                "berth_preference": "NO_PREFERENCE"
+            }
+        ],
+        "reservations": [
+            {
+                "passenger_id": 1,
+                "status": "CNF",
+                "berth_id": 1,
+                "coach_id": "S1",
+                "waiting_number": null,
+                "rac_number": null,
+                "fare": 0.0,
+                "refund": 0.0
+            }
+        ]
+    },
+    {
+        "booking_id": "B001",
+        "source_station": "Station A",
+        "destination_station": "Station D",
+        "quota": "GENERAL",
+        "class_type": "SL",
+        "fare_total": 0.0,
+        "refund_total": 0.0,
+        "status": "ACTIVE",
+        "passengers": [
+            {
+                "passenger_id": 1,
+                "name": "Arun",
+                "age": 25,
+                "gender": "Male",
+                "berth_preference": "NO_PREFERENCE"
+            }
+        ],
+        "reservations": [
+            {
+                "passenger_id": 1,
+                "status": "CNF",
+                "berth_id": 1,
+                "coach_id": "S1",
+                "waiting_number": null,
+                "rac_number": null,
+                "fare": 0.0,
+                "refund": 0.0
+            }
+        ]
+    },
+    {
+        "booking_id": "B001",
+        "source_station": "Station A",
+        "destination_station": "Station D",
+        "quota": "GENERAL",
+        "class_type": "SL",
+        "fare_total": 0.0,
+        "refund_total": 0.0,
+        "status": "ACTIVE",
+        "passengers": [
+            {
+                "passenger_id": 1,
+                "name": "Arun",
+                "age": 25,
+                "gender": "Male",
+                "berth_preference": "NO_PREFERENCE"
+            }
+        ],
+        "reservations": [
+            {
+                "passenger_id": 1,
+                "status": "CNF",
+                "berth_id": 1,
+                "coach_id": "S1",
+                "waiting_number": null,
+                "rac_number": null,
+                "fare": 0.0,
+                "refund": 0.0
+            }
+        ]
+    },
+    {
+        "booking_id": "B001",
+        "source_station": "Station A",
+        "destination_station": "Station D",
+        "quota": "GENERAL",
+        "class_type": "SL",
+        "fare_total": 0.0,
+        "refund_total": 0.0,
+        "status": "ACTIVE",
+        "passengers": [
+            {
+                "passenger_id": 1,
+                "name": "Arun",
+                "age": 25,
+                "gender": "Male",
+                "berth_preference": "NO_PREFERENCE"
+            }
+        ],
+        "reservations": [
+            {
+                "passenger_id": 1,
+                "status": "CNF",
+                "berth_id": 1,
+                "coach_id": "S1",
+                "waiting_number": null,
+                "rac_number": null,
+                "fare": 0.0,
+                "refund": 0.0
+            }
+        ]
+    },
+    {
+        "booking_id": "B001",
+        "source_station": "Station A",
+        "destination_station": "Station D",
+        "quota": "GENERAL",
+        "class_type": "SL",
+        "fare_total": 0.0,
+        "refund_total": 0.0,
+        "status": "ACTIVE",
+        "passengers": [
+            {
+                "passenger_id": 1,
+                "name": "Arun",
+                "age": 25,
+                "gender": "Male",
+                "berth_preference": "NO_PREFERENCE"
+            }
+        ],
+        "reservations": [
+            {
+                "passenger_id": 1,
+                "status": "CNF",
+                "berth_id": 1,
+                "coach_id": "S1",
+                "waiting_number": null,
+                "rac_number": null,
+                "fare": 0.0,
+                "refund": 0.0
+            }
+        ]
+    },
+    {
+        "booking_id": "B001",
+        "source_station": "Station A",
+        "destination_station": "Station D",
+        "quota": "GENERAL",
+        "class_type": "SL",
+        "fare_total": 0.0,
+        "refund_total": 0.0,
+        "status": "ACTIVE",
+        "passengers": [
+            {
+                "passenger_id": 1,
+                "name": "Arun",
+                "age": 25,
+                "gender": "Male",
+                "berth_preference": "NO_PREFERENCE"
+            }
+        ],
+        "reservations": [
+            {
+                "passenger_id": 1,
+                "status": "CNF",
+                "berth_id": 1,
+                "coach_id": "S1",
+                "waiting_number": null,
+                "rac_number": null,
+                "fare": 0.0,
+                "refund": 0.0
+            }
+        ]
+    },
+    {
+        "booking_id": "B001",
+        "source_station": "Station A",
+        "destination_station": "Station D",
+        "quota": "GENERAL",
+        "class_type": "SL",
+        "fare_total": 0.0,
+        "refund_total": 0.0,
+        "status": "ACTIVE",
+        "passengers": [
+            {
+                "passenger_id": 1,
+                "name": "Arun",
+                "age": 25,
+                "gender": "Male",
+                "berth_preference": "NO_PREFERENCE"
+            }
+        ],
+        "reservations": [
+            {
+                "passenger_id": 1,
+                "status": "CNF",
+                "berth_id": 1,
+                "coach_id": "S1",
+                "waiting_number": null,
+                "rac_number": null,
+                "fare": 0.0,
+                "refund": 0.0
+            }
+        ]
+    },
+    {
+        "booking_id": "B001",
+        "source_station": "Station A",
+        "destination_station": "Station D",
+        "quota": "GENERAL",
+        "class_type": "SL",
+        "fare_total": 0.0,
+        "refund_total": 0.0,
+        "status": "ACTIVE",
+        "passengers": [
+            {
+                "passenger_id": 1,
+                "name": "Arun",
+                "age": 25,
+                "gender": "Male",
+                "berth_preference": "NO_PREFERENCE"
+            }
+        ],
+        "reservations": [
+            {
+                "passenger_id": 1,
+                "status": "CNF",
+                "berth_id": 1,
+                "coach_id": "S1",
+                "waiting_number": null,
+                "rac_number": null,
+                "fare": 0.0,
+                "refund": 0.0
+            }
+        ]
+    },
+    {
+        "booking_id": "B001",
+        "source_station": "Station A",
+        "destination_station": "Station D",
+        "quota": "GENERAL",
+        "class_type": "SL",
+        "fare_total": 0.0,
+        "refund_total": 0.0,
+        "status": "ACTIVE",
+        "passengers": [
+            {
+                "passenger_id": 1,
+                "name": "Arun",
+                "age": 25,
+                "gender": "Male",
+                "berth_preference": "NO_PREFERENCE"
+            }
+        ],
+        "reservations": [
+            {
+                "passenger_id": 1,
+                "status": "CNF",
+                "berth_id": 1,
+                "coach_id": "S1",
+                "waiting_number": null,
+                "rac_number": null,
+                "fare": 0.0,
+                "refund": 0.0
+            }
+        ]
+    },
+    {
+        "booking_id": "B001",
+        "source_station": "Station A",
+        "destination_station": "Station D",
+        "quota": "GENERAL",
+        "class_type": "SL",
+        "fare_total": 0.0,
+        "refund_total": 0.0,
+        "status": "ACTIVE",
+        "passengers": [
+            {
+                "passenger_id": 1,
+                "name": "Arun",
+                "age": 25,
+                "gender": "Male",
+                "berth_preference": "NO_PREFERENCE"
+            }
+        ],
+        "reservations": [
+            {
+                "passenger_id": 1,
+                "status": "CNF",
+                "berth_id": 1,
+                "coach_id": "S1",
+                "waiting_number": null,
+                "rac_number": null,
+                "fare": 0.0,
+                "refund": 0.0
+            }
+        ]
+    },
+    {
+        "booking_id": "B001",
+        "source_station": "Station A",
+        "destination_station": "Station D",
+        "quota": "GENERAL",
+        "class_type": "SL",
+        "fare_total": 0.0,
+        "refund_total": 0.0,
+        "status": "ACTIVE",
+        "passengers": [
+            {
+                "passenger_id": 1,
+                "name": "Arun",
+                "age": 25,
+                "gender": "Male",
+                "berth_preference": "NO_PREFERENCE"
+            }
+        ],
+        "reservations": [
+            {
+                "passenger_id": 1,
+                "status": "CNF",
+                "berth_id": 1,
+                "coach_id": "S1",
+                "waiting_number": null,
+                "rac_number": null,
+                "fare": 0.0,
+                "refund": 0.0
+            }
+        ]
+    },
+    {
+        "booking_id": "B001",
+        "source_station": "Station A",
+        "destination_station": "Station D",
+        "quota": "GENERAL",
+        "class_type": "SL",
+        "fare_total": 0.0,
+        "refund_total": 0.0,
+        "status": "ACTIVE",
+        "passengers": [
+            {
+                "passenger_id": 1,
+                "name": "Arun",
+                "age": 25,
+                "gender": "Male",
+                "berth_preference": "NO_PREFERENCE"
+            }
+        ],
+        "reservations": [
+            {
+                "passenger_id": 1,
+                "status": "CNF",
+                "berth_id": 1,
+                "coach_id": "S1",
+                "waiting_number": null,
+                "rac_number": null,
+                "fare": 0.0,
+                "refund": 0.0
+            }
+        ]
+    },
+    {
+        "booking_id": "B001",
+        "source_station": "Station A",
+        "destination_station": "Station D",
+        "quota": "GENERAL",
+        "class_type": "SL",
+        "fare_total": 0.0,
+        "refund_total": 0.0,
+        "status": "ACTIVE",
+        "passengers": [
+            {
+                "passenger_id": 1,
+                "name": "Arun",
+                "age": 25,
+                "gender": "Male",
+                "berth_preference": "NO_PREFERENCE"
+            }
+        ],
+        "reservations": [
+            {
+                "passenger_id": 1,
+                "status": "CNF",
+                "berth_id": 1,
+                "coach_id": "S1",
+                "waiting_number": null,
+                "rac_number": null,
+                "fare": 0.0,
+                "refund": 0.0
+            }
+        ]
+    }
+]

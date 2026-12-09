@@ -1,0 +1,133 @@
+=== TRAIN RESERVATION ENGINE: 12601 (Sample Express) ===
+Departure: 2026-12-15T10:00:00
+
+[CMD #1 | Line 3] BOOK BK001 | Class=SL | Quota=GENERAL | Station A -> Station D | TotalFare=Rs 580.00
+  Passenger 101 (Ramesh, 64/Male): Status=CNF | Coach=S1, Berth=1 | Fare=Rs 145.00
+  Passenger 102 (Lakshmi, 48/Female): Status=CNF | Coach=S1, Berth=4 | Fare=Rs 145.00
+  Passenger 103 (Karthik, 34/Male): Status=CNF | Coach=S1, Berth=3 | Fare=Rs 145.00
+  Passenger 104 (Ananya, 9/Female): Status=CNF | Coach=S1, Berth=2 | Fare=Rs 145.00
+  Passenger 105 (Baby, 3/Female): Status=CNF | No Berth (Infant < 5) | Fare=Rs 0.00
+
+[CMD #2 | Line 4] BOOK BK002 | Class=SL | Quota=GENERAL | Station D -> Station H | TotalFare=Rs 195.00
+  Passenger 106 (Vikram, 29/Male): Status=CNF | Coach=S1, Berth=1 | Fare=Rs 195.00
+
+[CMD #3 | Line 5] BOOK BK003 | Class=SL | Quota=GENERAL | Station A -> Station L | TotalFare=Rs 2970.00
+  Passenger 107 (Suresh, 31/Male): Status=CNF | Coach=S1, Berth=5 | Fare=Rs 495.00
+  Passenger 108 (Deepak, 28/Male): Status=CNF | Coach=S1, Berth=6 | Fare=Rs 495.00
+  Passenger 109 (Manoj, 35/Male): Status=CNF | Coach=S1, Berth=8 | Fare=Rs 495.00
+  Passenger 110 (Arvind, 40/Male): Status=CNF | Coach=S1, Berth=10 | Fare=Rs 495.00
+  Passenger 111 (Prakash, 33/Male): Status=CNF | Coach=S1, Berth=7 | Fare=Rs 495.00
+  Passenger 112 (Naveen, 27/Male): Status=CNF | Coach=S1, Berth=9 | Fare=Rs 495.00
+
+[CMD #4 | Line 6] BOOK BK004 | Class=SL | Quota=GENERAL | Station A -> Station L | TotalFare=Rs 2475.00
+  Passenger 113 (Rahul, 24/Male): Status=CNF | Coach=S2, Berth=11 | Fare=Rs 495.00
+  Passenger 114 (Kiran, 26/Male): Status=CNF | Coach=S2, Berth=12 | Fare=Rs 495.00
+  Passenger 115 (Sanjay, 30/Male): Status=RAC | RAC #1 (Coach=S2, SideLowerBerth=17, Slot=0) | Fare=Rs 495.00
+  Passenger 116 (Mohan, 37/Male): Status=RAC | RAC #2 (Coach=S2, SideLowerBerth=17, Slot=1) | Fare=Rs 495.00
+  Passenger 117 (Vinay, 29/Male): Status=WL | WL #1 | Fare=Rs 495.00
+
+[CMD #5 | Line 7] BOOK BK005 | Class=SL | Quota=GENERAL | Station A -> Station L | TotalFare=Rs 1485.00
+  Passenger 118 (Tarun, 22/Male): Status=WL | WL #2 | Fare=Rs 495.00
+  Passenger 119 (Gaurav, 25/Male): Status=WL | WL #3 | Fare=Rs 495.00
+  Passenger 120 (Harish, 28/Male): Status=WL | WL #4 | Fare=Rs 495.00
+
+[CMD #6 | Line 8] BOOK (Booking=BK006) FAILED: Waitlist limit (6) exceeded for class SL
+
+[CMD #7 | Line 9] BOOK (Booking=BK_BAD_LADIES) FAILED: Quota eligibility failed
+
+[CMD #8 | Line 10] BOOK BK007 | Class=3A | Quota=LADIES | Station A -> Station E | TotalFare=Rs 577.50
+  Passenger 203 (Meera, 26/Female): Status=CNF | Coach=B1, Berth=21 | Fare=Rs 577.50
+
+[CMD #9 | Line 11] BOOK BK008 | Class=SL | Quota=SENIOR | Station B -> Station G | TotalFare=Rs 384.00
+  Passenger 301 (Gopal, 66/Male): Status=CNF | Coach=S2, Berth=14 | Fare=Rs 149.00
+  Passenger 302 (Sneha, 32/Female): Status=CNF | Coach=S2, Berth=13 | Fare=Rs 235.00
+
+[CMD #10 | Line 12] CANCEL BK008 | BookingStatus=PARTIALLY_CANCELLED | Quota=GENERAL | TotalRefund=Rs 51.75 | RemainingFare=Rs 235.00
+  Notice: Eligible senior removed; remaining passengers reverted to GENERAL fare.
+  Cancelled Passenger 301 (Gopal): CNF -> CANCELLED | Refund=Rs 51.75
+  Current -> Passenger 301 (Gopal, 66/Male): Status=CANCELLED | Refund=Rs 51.75 | Fare=Rs 149.00
+  Current -> Passenger 302 (Sneha, 32/Female): Status=CNF | Coach=S2, Berth=13 | Fare=Rs 235.00
+
+[CMD #11 | Line 13] BOOK (Booking=BK_EARLY_TATKAL) FAILED: Tatkal booking opens at 2026-12-14T10:00:00; cannot book at 2026-12-12T10:00:00
+
+[CMD #12 | Line 14] BOOK BK009 | Class=2A | Quota=TATKAL | Station A -> Station F | TotalFare=Rs 1209.60
+  Passenger 402 (Divya, 60/Female): Status=CNF | Coach=A1, Berth=41 | Fare=Rs 1209.60
+
+[CMD #13 | Line 15] CANCEL BK003 | BookingStatus=PARTIALLY_CANCELLED | Quota=GENERAL | TotalRefund=Rs 187.50 | RemainingFare=Rs 2475.00
+  Cancelled Passenger 107 (Suresh): CNF -> CANCELLED | Refund=Rs 187.50
+  Promoted Passenger 115 (Sanjay, Booking=BK004): NewStatus=CNF, Coach=S2, Berth=14, RAC=None
+  Promoted Passenger 117 (Vinay, Booking=BK004): NewStatus=RAC, Coach=S2, Berth=17, RAC=2
+  Current -> Passenger 107 (Suresh, 31/Male): Status=CANCELLED | Refund=Rs 187.50 | Fare=Rs 495.00
+  Current -> Passenger 108 (Deepak, 28/Male): Status=CNF | Coach=S1, Berth=6 | Fare=Rs 495.00
+  Current -> Passenger 109 (Manoj, 35/Male): Status=CNF | Coach=S1, Berth=8 | Fare=Rs 495.00
+  Current -> Passenger 110 (Arvind, 40/Male): Status=CNF | Coach=S1, Berth=10 | Fare=Rs 495.00
+  Current -> Passenger 111 (Prakash, 33/Male): Status=CNF | Coach=S1, Berth=7 | Fare=Rs 495.00
+  Current -> Passenger 112 (Naveen, 27/Male): Status=CNF | Coach=S1, Berth=9 | Fare=Rs 495.00
+
+[CMD #14 | Line 16] ERROR: Line 16: Invalid JSON (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))
+
+[CMD #15 | Line 17] PREPARE_CHART | Train=12601 | Finalized=True
+  Quota Conversion: Class=SL LADIES -> GENERAL (2 berths)
+  Quota Conversion: Class=3A LADIES -> GENERAL (1 berths)
+  Quota Conversion: Class=2A LADIES -> GENERAL (1 berths)
+  Auto-Cancelled WL: Booking=BK005 Passenger=120 (Harish) | FullRefund=Rs 495.00
+  --- COACH CHART ---
+  Coach S1:
+    Berth 1 (ID=1, LOWER): BK001/P101(Ramesh,CNF,Station A->Station D), BK002/P106(Vikram,CNF,Station D->Station H)
+    Berth 2 (ID=2, MIDDLE): BK001/P104(Ananya,CNF,Station A->Station D)
+    Berth 3 (ID=3, UPPER): BK001/P103(Karthik,CNF,Station A->Station D)
+    Berth 4 (ID=4, LOWER): BK001/P102(Lakshmi,CNF,Station A->Station D)
+    Berth 5 (ID=5, MIDDLE): VACANT
+    Berth 6 (ID=6, UPPER): BK003/P108(Deepak,CNF,Station A->Station L)
+    Berth 7 (ID=7, SIDE_LOWER): BK003/P111(Prakash,CNF,Station A->Station L)
+    Berth 8 (ID=8, SIDE_UPPER): BK003/P109(Manoj,CNF,Station A->Station L)
+    Berth 9 (ID=9, SIDE_LOWER): BK003/P112(Naveen,CNF,Station A->Station L)
+    Berth 10 (ID=10, SIDE_UPPER): BK003/P110(Arvind,CNF,Station A->Station L)
+  Coach S2:
+    Berth 1 (ID=11, LOWER): BK004/P113(Rahul,CNF,Station A->Station L)
+    Berth 2 (ID=12, MIDDLE): BK004/P114(Kiran,CNF,Station A->Station L)
+    Berth 3 (ID=13, UPPER): BK008/P302(Sneha,CNF,Station B->Station G)
+    Berth 4 (ID=14, LOWER): BK004/P115(Sanjay,CNF,Station A->Station L)
+    Berth 5 (ID=15, MIDDLE): BK004/P116(Mohan,CNF,Station A->Station L)
+    Berth 6 (ID=16, UPPER): BK004/P117(Vinay,CNF,Station A->Station L)
+    Berth 7 (ID=17, SIDE_LOWER): BK005/P118(Tarun,RAC,Station A->Station L), BK005/P119(Gaurav,RAC,Station A->Station L)
+    Berth 8 (ID=18, SIDE_UPPER): VACANT
+    Berth 9 (ID=19, SIDE_LOWER): VACANT
+    Berth 10 (ID=20, SIDE_UPPER): VACANT
+  Coach B1:
+    Berth 1 (ID=21, LOWER): BK007/P203(Meera,CNF,Station A->Station E)
+    Berth 2 (ID=22, MIDDLE): VACANT
+    Berth 3 (ID=23, UPPER): VACANT
+    Berth 4 (ID=24, LOWER): VACANT
+    Berth 5 (ID=25, MIDDLE): VACANT
+    Berth 6 (ID=26, UPPER): VACANT
+    Berth 7 (ID=27, SIDE_LOWER): VACANT
+    Berth 8 (ID=28, SIDE_UPPER): VACANT
+    Berth 9 (ID=29, SIDE_LOWER): VACANT
+    Berth 10 (ID=30, SIDE_UPPER): VACANT
+  Coach B2:
+    Berth 1 (ID=31, LOWER): VACANT
+    Berth 2 (ID=32, MIDDLE): VACANT
+    Berth 3 (ID=33, UPPER): VACANT
+    Berth 4 (ID=34, LOWER): VACANT
+    Berth 5 (ID=35, MIDDLE): VACANT
+    Berth 6 (ID=36, UPPER): VACANT
+    Berth 7 (ID=37, SIDE_LOWER): VACANT
+    Berth 8 (ID=38, SIDE_UPPER): VACANT
+    Berth 9 (ID=39, SIDE_LOWER): VACANT
+    Berth 10 (ID=40, SIDE_UPPER): VACANT
+  Coach A1:
+    Berth 1 (ID=41, LOWER): BK009/P402(Divya,CNF,Station A->Station F)
+    Berth 2 (ID=42, UPPER): VACANT
+    Berth 3 (ID=43, LOWER): VACANT
+    Berth 4 (ID=44, UPPER): VACANT
+    Berth 5 (ID=45, LOWER): VACANT
+    Berth 6 (ID=46, UPPER): VACANT
+    Berth 7 (ID=47, SIDE_LOWER): VACANT
+    Berth 8 (ID=48, SIDE_UPPER): VACANT
+    Berth 9 (ID=49, SIDE_LOWER): VACANT
+    Berth 10 (ID=50, SIDE_UPPER): VACANT
+  --- FINAL WAITLIST (0 active) ---
+    (Empty - all remaining WL passengers auto-cancelled with full refund)
+
+=== SUMMARY: Total=15, Succeeded=11, Failed=4, Events=37 ===
